@@ -19,7 +19,7 @@ Lead Engineer at Reservato.ai, owning engineering end to end: backend, mobile, w
 
 ![Commits per week across approved public GitHub repositories](widgets/activity.svg)
 
-4 commits across 4 approved public GitHub repositories in the last 90 days \(synchronised 2026-12-17\). [Explore the Observatory](https://dev-identity-ten.vercel.app/observatory)
+1 commits across 4 approved public GitHub repositories in the last 90 days \(synchronised 2026-12-17\). [Explore the Observatory](https://dev-identity-ten.vercel.app/observatory)
 
 ## FEATURED PROJECTS
 
